@@ -1,1 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bintang Dwi | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+<!-- NAVBAR -->
+<nav>
+    <h2>Bintang</h2>
+    <ul>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#projects">Proyek</a></li>
+        <li><a href="#skills">Skill</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+    <img src="foto/_dsf2354.png" class="profile">
+    <h1>Bintang Dwi</h1>
+    <p>Web Developer | IoT Enthusiast</p>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="container">
+    <h2>Tentang Saya</h2>
+    <p> Halo, saya Bintang. Saya lahir di Batam pada tanggal 10 Mei 2007. 
+        Saat ini saya sedang menempuh pendidikan di POLITEKNIK NEGERI BATAM dan mengambil prodi Teknologi Rekayasa Perangkat Lunak (TRPL) di jurusan Teknik Informatika.
+        Saya adalah seorang calon programmer yang memiliki minat dalam pengembangan web 
+        menggunakan PHP dan MySQL. Saya terus belajar dan mengembangkan skill untuk menjadi developer profesional.
+        Saya memiliki Hobi mulai dari bermain video game, olahraga ringan, bug hunter, dan juga suka jajan. 
+    </p>
+    <ul> 
+        <li><b>Alamat:</b> Batam, Indonesia</li> 
+        <li><b>Email:</b> bintangdwi190@email.com</li> 
+        <li><b>GitHub:</b> <a href="https://github.com/BintangDwiImamDermawan" target="_blank">BintangDwiImamDermawan</a></li> 
+        <li><b>LinkedIn:</b> <a href="https://www.linkedin.com/in/bintang-dwi-imam-dermawan-1a30632b4/">Bintang Dwi Imam Dermawan</a></li> </ul>
+</section>
+
+<section class="education"> 
+    <h2>Pendidikan</h2> 
+    <ul> 
+        <li> <b>Kuliah (Sekarang)</b><br> Teknologi Rekayasa Perangkat Lunak (TRPL) / Teknik Informatika<br> 2025 - Sekarang </li> 
+        <li> <b>SMK</b><br> SMKN 7 Batam / Jurusan Rekayasa Perangkat Lunak<br> 2022 - 2025 </li> 
+    </ul> 
+</section>
+
+<!-- PROJECT -->
+<section id="projects" class="container">
+    <h2>Proyek</h2>
+
+    <h3>SMK</h3>
+    <div class="card">
+        <ul>
+            <li> <b>Smart Trash Bin berbasis IoT</b>
+                <br> Mengembangkan sistem tempat sampah otomatis menggunakan sensor untuk membuka tutup secara otomatis tanpa sentuhan, meningkatkan higienitas dan efisiensi penggunaan. </li> 
+            <li> <b>Sistem Pendeteksi Gas berbasis IoT</b>
+                <br> Merancang alat pendeteksi kebocoran gas menggunakan sensor yang mampu memberikan peringatan dini untuk meningkatkan keamanan lingkungan. </li> 
+            <li> <b>Sistem Alarm/Bell Sekolah Otomatis</b>
+                <br> Membangun aplikasi berbasis web untuk mengatur jadwal bel sekolah secara otomatis, sehingga meningkatkan efisiensi operasional dan mengurangi ketergantungan pada sistem manual. </li>
+        </ul>
+    </div>
+
+    <h3>Kuliah</h3>
+    <div class="project-grid">
+
+        <div class="project" onclick="openModal('ajuk')">
+            <img src="foto/ajuk.png">
+            <h4>AJUK – Sistem Pengajuan Dokumen Warga Digital</h4>
+        </div>
+
+        <div class="project" onclick="openModal('pdf')">
+            <img src="foto/converter.jpeg">
+            <h4>Mini Aplikasi PDF Converter</h4>
+        </div>
+
+        <div class="project" onclick="openModal('ccso')">
+            <img src="foto/ccso.png">
+            <h4>CCSO – Dashboard Monitoring “One for All”</h4>
+        </div>
+
+    </div>
+</section>
+
+<!-- SKILL -->
+<section id="skills" class="container">
+    <h2>Skill</h2>
+
+    <div class="skill-box">
+        <h4>Programming</h4>
+        <p>PHP, MySQL, JavaScript, HTML, CSS</p>
+    </div>
+
+    <div class="skill-box">
+        <h4>Graphic Design</h4>
+        <p>Poster, Feed, Banner, Visual Design</p>
+    </div>
+
+    <div class="skill-box">
+        <h4>IoT</h4>
+        <p>Sensor, Mikrokontroler</p>
+    </div>
+
+    <h3>Soft Skills</h3> 
+    <p> Leadership, Mentoring, Analytics, Komunikasi, Problem Solving, Teamwork </p>
+
+    <h3>Tools</h3>
+    <div class="tools">
+        <img src="https://cdn-icons-png.flaticon.com/512/5968/5968705.png">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968520.png">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968525.png">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968292.png">
+    <img src="https://cdn-icons-png.flaticon.com/512/906/906324.png">
+    <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png">
+    <img src="https://cdn-icons-png.flaticon.com/512/919/919836.png">
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968472.png">
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Bintang Dwi</p>
+</footer>
+
+<!-- MODAL -->
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span onclick="closeModal()">&times;</span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDesc"></p>
+        <img id="modalImg">
+    </div>
+</div>
+
+<script>
+function openModal(type) {
+    const title = document.getElementById("modalTitle");
+    const desc = document.getElementById("modalDesc");
+    const img = document.getElementById("modalImg");
+
+    if(type === 'ajuk'){
+        title.innerText = "AJUK";
+        desc.innerText = "Sistem pengajuan dokumen warga digital.";
+        img.src = "https://via.placeholder.com/400x200";
+    }
+    if(type === 'pdf'){
+        title.innerText = "PDF Converter";
+        desc.innerText = "Aplikasi convert ke PDF.";
+        img.src = "https://via.placeholder.com/400x200";
+    }
+    if(type === 'ccso'){
+        title.innerText = "CCSO Dashboard";
+        desc.innerText = "Dashboard monitoring.";
+        img.src = "https://via.placeholder.com/400x200";
+    }
+
+    document.getElementById("modal").style.display = "flex";
+}
+
+function closeModal(){
+    document.getElementById("modal").style.display = "none";
+}
+</script>
+
+</body>
+</html>
